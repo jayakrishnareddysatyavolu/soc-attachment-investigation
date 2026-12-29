@@ -1,0 +1,10 @@
+SalaryUpdate.txt SHA-256 081b6be114e8f0745d6a91248d51d7529e1682210e8434a3239def2fdad2a354
+Message date: 2026-12-10 09:01:00+00:00 To: anita@corp.test
+Gateway: 09:01:00 UTC | anita -> FIN07 -> 10.0.0.7
+2026-12-10T08:55:00Z R6 4624 RemoteInteractive success
+2026-12-10T09:03:10Z P1 4688 explorer.exe -> notepad.exe SalaryUpdate.txt
+    1 2026-12-10 09:03:15.000000Z     10.0.0.7 → 10.0.0.2     DNS 84 Standard query 0x002d A update.payroll-help.test
+    2 2026-12-10 09:03:15.010000Z     10.0.0.2 → 10.0.0.7     DNS 100 Standard query response 0x002d A update.payroll-help.test A 203.0.113.17
+    3 2026-12-10 09:03:16.000000Z     10.0.0.7 → 203.0.113.17 TCP 54 53100 → 443 [SYN] Seq=0 Win=8192 Len=0
+    4 2026-12-10 09:03:16.010000Z 203.0.113.17 → 10.0.0.7     TCP 54 443 → 53100 [SYN, ACK] Seq=0 Ack=1 Win=8192 Len=0
+    5 2026-12-10 09:03:16.020000Z     10.0.0.7 → 203.0.113.17 TCP 54 53100 → 443 [ACK] Seq=1 Ack=1 Win=8192 Len=0

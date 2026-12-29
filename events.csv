@@ -1,0 +1,15 @@
+id,utc,host,account,event,src,logon,detail
+R1,2026-12-10T08:50:00Z,FIN07,anita,4625,198.51.100.41,10,RemoteInteractive failure
+S1,2026-12-10T08:50:15Z,DEV01,backup,sshd_failed,10.0.0.9,SSH,Failed password
+R2,2026-12-10T08:51:00Z,FIN07,anita,4625,198.51.100.41,10,RemoteInteractive failure
+S2,2026-12-10T08:51:15Z,DEV01,backup,sshd_failed,10.0.0.9,SSH,Failed password
+B1,2026-12-10T08:51:30Z,FIN08,anita,4624,10.0.0.11,2,Local console sign-in
+R3,2026-12-10T08:52:00Z,FIN07,anita,4625,198.51.100.41,10,RemoteInteractive failure
+S3,2026-12-10T08:52:15Z,DEV01,backup,sshd_failed,10.0.0.9,SSH,Failed password
+R4,2026-12-10T08:53:00Z,FIN07,anita,4625,198.51.100.41,10,RemoteInteractive failure
+S4,2026-12-10T08:53:15Z,DEV01,backup,sshd_failed,10.0.0.9,SSH,Failed password
+R5,2026-12-10T08:54:00Z,FIN07,anita,4625,198.51.100.41,10,RemoteInteractive failure
+S5,2026-12-10T08:54:15Z,DEV01,backup,sshd_failed,10.0.0.9,SSH,Failed password
+R6,2026-12-10T08:55:00Z,FIN07,anita,4624,198.51.100.41,10,RemoteInteractive success
+P1,2026-12-10T09:03:10Z,FIN07,anita,4688,10.0.0.7,process,explorer.exe -> notepad.exe SalaryUpdate.txt
+P2,2026-12-10T09:03:12Z,FIN08,lee,4688,10.0.0.8,process,explorer.exe -> browser.exe
